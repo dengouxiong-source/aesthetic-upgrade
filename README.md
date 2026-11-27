@@ -1,4 +1,4 @@
-# 审美外挂 · aesthetic-upgrade
+# AI审美skill · aesthetic
 
 给 AI 装上审美外挂：一个帮 AI 为海报、网页与界面交互建立**有区别的设计方向**，并把作品真正做完的 Skill。
 
