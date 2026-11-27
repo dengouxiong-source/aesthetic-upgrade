@@ -1,0 +1,78 @@
+{
+  "name": "aesthetic-upgrade",
+  "display_name": "审美外挂",
+  "version": "1.0.0",
+  "personal_information_included": false,
+  "resources": [
+    {
+      "file": "aesthetic-upgrade/agents/openai.yaml",
+      "bytes": 308,
+      "sha256": "55d7508d320b3c70c123139d1bca912ee382259f8012d82a1c46e83a21a60550"
+    },
+    {
+      "file": "aesthetic-upgrade/assets/motion-lab/index.html",
+      "bytes": 5015,
+      "sha256": "c0bd518a14b4b7f336870aef34e896638846d456ff72ad49a998455fac6c0965"
+    },
+    {
+      "file": "aesthetic-upgrade/assets/motion-lab/motion-kit.css",
+      "bytes": 9421,
+      "sha256": "814e3993b681707521e2f75f5417a5959a204c9dc230683eea59b49b041e1248"
+    },
+    {
+      "file": "aesthetic-upgrade/assets/motion-lab/motion-kit.js",
+      "bytes": 5507,
+      "sha256": "1f3ff5fd3ca1905503bbca3dfea502ac3d7dda128bd2613420a488472ce217b0"
+    },
+    {
+      "file": "aesthetic-upgrade/assets/three-stage.js",
+      "bytes": 2717,
+      "sha256": "d8497f6cdd84819fecf2545188ce77afa0acfe9d2c6b97bf75b5152b50ceea3b"
+    },
+    {
+      "file": "aesthetic-upgrade/references/directions.md",
+      "bytes": 2615,
+      "sha256": "7fb9dbf0a8b4aa4ec1d959b1b0c36d1f49ff4a000183eecf6830c4f2740ed1e4"
+    },
+    {
+      "file": "aesthetic-upgrade/references/effects.md",
+      "bytes": 3711,
+      "sha256": "7bdf58c55d948c4d82e75266171e60f4907c2b825f73824bb145604d308d9ed9"
+    },
+    {
+      "file": "aesthetic-upgrade/references/motion.md",
+      "bytes": 2218,
+      "sha256": "68fb8fe341adecdb07db47a797d27b54c267042de30ff50378e2e302f8f3ac93"
+    },
+    {
+      "file": "aesthetic-upgrade/references/posters.md",
+      "bytes": 2296,
+      "sha256": "b3a21f80e57f46ba36e53a816cdbe269996ea02539de95f7dbc18573e3db7370"
+    },
+    {
+      "file": "aesthetic-upgrade/references/refinement.md",
+      "bytes": 1369,
+      "sha256": "3da1635dcba24156b0e727d0616280a87ed31a5f8d291c2ec06f292aab3ab382"
+    },
+    {
+      "file": "aesthetic-upgrade/references/sources.md",
+      "bytes": 2341,
+      "sha256": "559bebee9f6b2b88d430826a83d19789bfe86e8e0e862c6d6ef3fd66bc234a6d"
+    },
+    {
+      "file": "aesthetic-upgrade/references/web.md",
+      "bytes": 1816,
+      "sha256": "67d777e865f5db9063093a10ec4f86d863e7dc9d1409d0b3eb2362d3bc1664a2"
+    },
+    {
+      "file": "aesthetic-upgrade/SKILL.md",
+      "bytes": 4736,
+      "sha256": "98fe90ef383da9cd4b802da97aed8c6f36cc980dcfdef864395e11632566dd39"
+    },
+    {
+      "file": "使用说明.md",
+      "bytes": 1583,
+      "sha256": "9190e98a12d7d8aa85eb09dc1b8c30066b5b2efe5b2f9bc4678f3e6c6a47e60c"
+    }
+  ]
+}
