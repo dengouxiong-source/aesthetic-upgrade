@@ -63,8 +63,17 @@ aesthetic-upgrade/
 
 ## 授权
 
-本项目以 [知识共享 署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 发布，完整条款见 [LICENSE](LICENSE)。
+本项目采用双授权，按内容类型区分：
 
-你可以自由复制、分享、修改和商用，但须注明出处：
+| 内容 | 授权 | 条款 |
+| --- | --- | --- |
+| 文档与设计方法：`SKILL.md`、`references/`、`agents/openai.yaml`、`使用说明.md`、`包清单.json`、`README.md` | [知识共享 署名 4.0 国际（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) | [LICENSE](LICENSE) |
+| 代码：`aesthetic-upgrade/assets/` 下的 `three-stage.js` 与 `motion-lab/`（`index.html`、`motion-kit.js`、`motion-kit.css`） | [MIT](https://opensource.org/license/mit) | [LICENSE-CODE](LICENSE-CODE) |
 
-> 审美外挂（aesthetic-upgrade），作者 [dengouxiong-source](https://github.com/dengouxiong-source)，CC BY 4.0
+两者都允许自由复制、分享、修改和商用。
+
+- 使用或改编**文档与方法**时，请注明出处：
+
+  > 审美外挂（aesthetic-upgrade），作者 [dengouxiong-source](https://github.com/dengouxiong-source)，CC BY 4.0
+
+- 使用**代码**时，请在副本中保留 [LICENSE-CODE](LICENSE-CODE) 中的版权声明与许可声明。
