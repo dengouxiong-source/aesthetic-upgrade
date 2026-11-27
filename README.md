@@ -1,4 +1,4 @@
-# AI审美skill · aesthetic
+# AI审美skill · Aesthetic
 
 给 AI 装上审美外挂：一个帮 AI 为海报、网页与界面交互建立**有区别的设计方向**，并把作品真正做完的 Skill。
 
@@ -74,6 +74,6 @@ aesthetic-upgrade/
 
 - 使用或改编**文档与方法**时，请注明出处：
 
-  > 审美外挂（aesthetic-upgrade），作者 [dengouxiong-source](https://github.com/dengouxiong-source)，CC BY 4.0
+  > AI审美skill · Aesthetic，作者 [dengouxiong-source](https://github.com/dengouxiong-source)，CC BY 4.0
 
 - 使用**代码**时，请在副本中保留 [LICENSE-CODE](LICENSE-CODE) 中的版权声明与许可声明。
